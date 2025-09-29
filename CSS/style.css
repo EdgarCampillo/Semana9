@@ -1,0 +1,70 @@
+*{
+    text-align: center;
+    margin: auto;
+    font-family: sans-serif;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #9cb6d2, #00c6ff);
+  color: #333;
+  text-align: center;
+  padding: 20px;
+}
+
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+  display: inline-block;
+}
+
+input[type="text"] {
+  padding: 10px;
+  margin: 5px;
+  border: 2px solid #007bff;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #00c6ff;
+  box-shadow: 0 0 8px #00c6ff;
+}
+
+form input[type="text"],
+form input[type="submit"]{
+    display: block;
+    margin: 10px auto;
+}
+
+img {
+  width: 250px;   
+  height: auto;   
+  display: block;
+  margin: 10px auto; 
+  border-radius: 10px; 
+}
+
+#calcular {
+  background-color: #007bff; /* azul */
+  color: white; /* texto blanco */
+  border: none; 
+  padding: 10px 20px; 
+  border-radius: 8px; /* bordes redondeados */
+  cursor: pointer; /* cambia el puntero al pasar */
+  font-size: 16px;
+}
+
+#calcular:hover {
+  background-color: #0056b3; /* azul más oscuro al pasar el mouse */
+}
+
+#resultado {
+  font-size: 32px;
+  font-weight: bold;
+  color: red;
+}
